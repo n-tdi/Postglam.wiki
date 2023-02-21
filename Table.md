@@ -1,5 +1,4 @@
-# Table
-A table represents a Postgresql table! You're able to create tables and insert rows into them. If you're interested in modifying or accessing a single row in a table, see [Row](https://docs.postglam.tech). If you don't know how to use a database object, you should see [Database](https://docs.postglam.tech).
+A table represents a Postgresql table! You're able to create tables and insert rows into them. If you're interested in modifying or accessing a single row in a table, see [Row](https://github.com/n-tdi/Postglam/wiki/Row). If you don't know how to use a database object, you should see [Database](https://github.com/n-tdi/Postglam/wiki/Database).
 
 ## Accessing and Creating a table
 By default, if a table does not exist within the `Database` that we made earlier, it will automatically create one with the given information.
@@ -130,7 +129,7 @@ Table table = ...
 
 table.alter().dropColumn(new Column(table, "level"));
 ```
-_If you need any help understanding what in the hell a Column is. Review the Column wiki!_
+_If you need any help understanding what in the hell a Column is. Review the [Column](https://github.com/n-tdi/Postglam/wiki/Column) wiki!_
 
 Altering a table with Postglam has never been easier. 
 

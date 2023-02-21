@@ -1,6 +1,3 @@
-# Database
-The Database class represents a Postgresql database. This class is used for everything in Postglam and it is super easy to use!
-
 ## Creating a Database object
 For reference, everything is being created in the main method for simplicity sake, but it is up to you to structure your project any way you may like!
 
